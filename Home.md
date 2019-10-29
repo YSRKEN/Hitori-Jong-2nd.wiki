@@ -1,1 +1,1 @@
-Welcome to the Hitori-Jong-2nd wiki!
+一人用ミリジャン練習ツール「ヒトリジャン」の取り扱い説明書です。
